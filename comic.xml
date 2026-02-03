@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<biblioteca_manga>
+    <manga id="manga1">
+        <titulo>One Piece</titulo>
+        <autor>Eiichiro Oda</autor>
+        <genero>Shonen</genero>
+        <estado>En curso</estado>
+        <precio moneda="EUR">16</precio>
+    </manga>
+<manga id="manga2">
+        <titulo>Dragon Ball</titulo>
+        <autor>Akira Toriyama</autor>
+        <genero>Artes Marciales</genero>
+        <estado>Finalizado</estado>
+        <precio moneda="EUR">8</precio>
+    </manga>
+</biblioteca_manga>
